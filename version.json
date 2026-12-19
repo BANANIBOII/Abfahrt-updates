@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/BANANIBOII/Abfahrt-updates/main/abfahrtsmonitor.apk",
-  "changelog": "Einheitliche Bedienung in allen Designs, Widget-Vorschau und frischere Zeiten, größere Tippflächen"
+  "changelog": "Sortieren, Bearbeiten und Löschen von Haltestellen, Anpinnen, Gruppen/Wege, „fällt aus“ und durchgestrichene Zeit bei Verspätung, „Zuletzt gesucht“, „Haltestellen in meiner Nähe“, Fußweg, „schaffst du“, „Als Widget anlegen“, „Fahrt verfolgen“, Widget-Balken und Animationen"
 }
