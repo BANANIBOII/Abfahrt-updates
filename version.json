@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/BANANIBOII/Abfahrt-updates/main/abfahrtsmonitor.apk",
-  "changelog": "Widget-Fehler behoben, alle Designs im Abfahrten-Layout, System hell/dunkel, mehrere Widgets im Launcher, Einstellungen pro Widget"
+  "changelog": "Einheitliche Bedienung in allen Designs, Widget-Vorschau und frischere Zeiten, größere Tippflächen"
 }
