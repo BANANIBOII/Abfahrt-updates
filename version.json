@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/BANANIBOII/Abfahrt-updates/main/abfahrtsmonitor.apk",
-  "changelog": "Design Abfahrten, Filter, Deutschland-Suche, neue Widgets"
+  "changelog": "Widget-Fehler behoben, alle Designs im Abfahrten-Layout, System hell/dunkel, mehrere Widgets im Launcher, Einstellungen pro Widget"
 }
