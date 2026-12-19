@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.9.1",
   "apkUrl": "https://raw.githubusercontent.com/BANANIBOII/Abfahrt-updates/main/abfahrtsmonitor.apk",
-  "changelog": "Sortieren, Bearbeiten und Löschen von Haltestellen, Anpinnen, Gruppen/Wege, „fällt aus“ und durchgestrichene Zeit bei Verspätung, „Zuletzt gesucht“, „Haltestellen in meiner Nähe“, Fußweg, „schaffst du“, „Als Widget anlegen“, „Fahrt verfolgen“, Widget-Balken und Animationen"
+  "changelog": "Widget: „Widget konnte nicht geladen werden“ behoben, Abfahrten und Fortschrittsbalken werden wieder angezeigt"
 }
